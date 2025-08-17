@@ -1,0 +1,10 @@
+### Create a new Notification
+POST http://localhost:8080/api/notifications
+Content-Type: application/json
+
+{
+  "message": "New author created successfully!"
+}
+
+### Get all Notifications
+GET http://localhost:8080/api/notifications

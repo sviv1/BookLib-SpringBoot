@@ -1,0 +1,25 @@
+meta {
+  name: Create Book
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8080/api/books?authorId=1
+  body: json
+  auth: inherit
+}
+
+params:query {
+  authorId: 1
+}
+
+body:json {
+  {
+    "title": "Rush Hour"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
